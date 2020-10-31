@@ -1,0 +1,1 @@
+Check, how to access this page
