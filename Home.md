@@ -1,4 +1,4 @@
-![direct link](../images/kopfzeile_1.png)
+![direct link](/images/kopfzeile_1.png)
 
 # This is a Wiki Test
 Edit Mode is Markdown
