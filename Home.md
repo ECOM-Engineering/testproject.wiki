@@ -1,4 +1,3 @@
-[[images/kopfzeile_1.png]]
 
 # This is a Wiki Test
 Edit Mode is Markdown
@@ -6,3 +5,4 @@ Edit Mode is Markdown
 It looks **good**.
 How to insert graphics?
 
+[[testproject/images/kopfzeile_1.png]]
