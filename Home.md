@@ -1,4 +1,4 @@
-![direct link](/images/kopfzeile_1.png)
+
 
 # This is a Wiki Test
 Edit Mode is Markdown
@@ -6,3 +6,4 @@ Edit Mode is Markdown
 It looks **good**.
 How to insert graphics?
 
+![](https://github.com/ECOM-Klaus/testproject/blob/master/images/kopfzeile_1.png)
