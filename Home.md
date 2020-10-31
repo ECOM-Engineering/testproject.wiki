@@ -3,5 +3,6 @@ Edit Mode is Markdown
 ## Using git markdown editor
 It looks **good**.
 How to insert graphics?
+[[images/kopfzeile_1.tif]]
 
 
