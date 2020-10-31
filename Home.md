@@ -5,4 +5,4 @@ Edit Mode is Markdown
 It looks **good**.
 How to insert graphics?
 
-[[ECOM-Klaus/testproject/images/kopfzeile_1.png]]
+![](images/kopfzeile_1.png)
