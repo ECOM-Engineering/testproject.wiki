@@ -8,4 +8,4 @@ How to insert graphics?
 
 ![](https://github.com/ECOM-Klaus/testproject/blob/master/images/kopfzeile_1.png)
 
-<img src="https://github.com/ECOM-Klaus/testproject/blob/master/images/kopfzeile_1.png" width="200">
+<img src="https://github.com/ECOM-Klaus/testproject/blob/master/images/kopfzeile_1.png" width="500">
