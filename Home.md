@@ -2,10 +2,23 @@
 Edit Mode is Markdown
 ## Using git markdown editor
 It looks **good**.
-1. one
-1. two
 
-1. three
+[Useful Markdown description ](https://www.markdownguide.org/basic-syntax/)
+
+- one
+- two
+- three
+
+two spaces or \ needed for line break:  
+line 1  
+line 2 <br>
+line3 \
+line 4
+
+1. line 1  
+1. line 2 <br>
+1. line3 \
+1. line 4
 
 How to insert graphics?
 
