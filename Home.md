@@ -1,5 +1,3 @@
-
-
 # This is a Wiki Test
 Edit Mode is Markdown
 ## Using git markdown editor
