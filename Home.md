@@ -3,7 +3,7 @@ Edit Mode is Markdown
 ## Using git markdown editor
 It looks **good**.
 
-[Useful Markdown description ](https://www.markdownguide.org/basic-syntax/)
+[Useful Markdown description ](https://www.markdownguide.org/basic-syntax/)  
 [some editors](https://www.ionos.de/digitalguide/websites/web-entwicklung/markdown-editoren/)
 
 - one
