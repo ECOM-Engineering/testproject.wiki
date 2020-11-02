@@ -24,6 +24,6 @@ How to insert graphics?
 
 ![](https://github.com/ECOM-Klaus/testproject/blob/master/images/kopfzeile_1.png)
 
-### Reducing image size possible with using html
+### Reducing image size possible using html
 
 <img src="https://github.com/ECOM-Klaus/testproject/blob/master/images/kopfzeile_1.png" width="500">
