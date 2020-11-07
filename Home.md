@@ -9,8 +9,6 @@ It looks **good**.
 [https://dillinger.io/](https://dillinger.io/)  
 [Stack Edit](https://stackedit.io/app#)
 
-## generate diagrams with
-[Mermaid Live Editor](https://mermaid-js.github.io/mermaid-live-editor/ )
 
 ### Test Lists
 - one
@@ -36,7 +34,11 @@ How to insert graphics?
 
 <img src="https://github.com/ECOM-Klaus/testproject/blob/master/images/kopfzeile_1.png" width="500">
 
-## Insert diagrams using mermaid MD
+## generate diagrams with
+[Mermaid Live Editor](https://mermaid-js.github.io/mermaid-live-editor/ )
+or directly with [Stack Edit](https://stackedit.io/app#)
+
+## Insert diagrams using mermaid
 Use [AddOn for chrome](https://github.com/BackMarket/github-mermaid-extension) for direct displaying graph in github
 
 ```mermaid
