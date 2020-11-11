@@ -1,8 +1,9 @@
-### Check, how to access this page
-Yeah, it appears on the sidebar 
+## Check, how to access this page
+Yeah, new page appears on the sidebar 
 
 And this will produce a flow chart using
-[mermaid](https://mermaid-js.github.io/mermaid/#/):
+[mermaid](https://mermaid-js.github.io/mermaid/#/):  
+[Display directly in Chrome browser using addon](https://chrome.google.com/webstore/detail/mermaid-diagrams/phfcghedmopjadpojhmmaffjmfiakfil)
 
 ```mermaid
 graph LR
