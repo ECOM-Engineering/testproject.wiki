@@ -3,14 +3,13 @@ Edit Mode is Markdown
 ## Using git markdown editor
 It looks **good**.
 
-[Useful Markdown description ](https://www.markdownguide.org/basic-syntax/)  
+[Very Useful Markdown description ](https://www.markdownguide.org/basic-syntax/)  
 [some editors](https://www.ionos.de/digitalguide/websites/web-entwicklung/markdown-editoren/)  
 **Super**:  
 [https://dillinger.io/](https://dillinger.io/)  
 [Stack Edit](https://stackedit.io/app#)
 
-
-### Test Lists
+## Test Lists
 - one
 - two
 - three
@@ -37,6 +36,8 @@ How to insert graphics?
 ## generate diagrams with
 [Mermaid Live Editor](https://mermaid-js.github.io/mermaid-live-editor/ )
 or directly with [Stack Edit](https://stackedit.io/app#)
+
+### Following Text is written using [Stack Edit](https://stackedit.io/app#) 
 
 ## Insert diagrams using mermaid
 Use [AddOn for chrome](https://github.com/BackMarket/github-mermaid-extension) for direct displaying graph in github
