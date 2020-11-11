@@ -1,7 +1,8 @@
 ### Check, how to access this page
 Yeah, it appears on the sidebar 
 
-And this will produce a flow chart using mermaid:
+And this will produce a flow chart using
+[mermaid](https://mermaid-js.github.io/mermaid/#/):
 
 ```mermaid
 graph LR
@@ -12,8 +13,7 @@ C --> D
 ```
 
 # Following Text is written using [Stack Edit](https://stackedit.io/app#) 
-
-## Insert diagrams using mermaid
+***Diagrams insert using mermaid***  
 Use [AddOn for chrome](https://github.com/BackMarket/github-mermaid-extension) for direct displaying graph in github
 
 ```mermaid
