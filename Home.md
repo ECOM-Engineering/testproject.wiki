@@ -37,31 +37,3 @@ How to insert graphics?
 [Mermaid Live Editor](https://mermaid-js.github.io/mermaid-live-editor/ )
 or directly with [Stack Edit](https://stackedit.io/app#)
 
-### Following Text is written using [Stack Edit](https://stackedit.io/app#) 
-
-## Insert diagrams using mermaid
-Use [AddOn for chrome](https://github.com/BackMarket/github-mermaid-extension) for direct displaying graph in github
-
-```mermaid
-sequenceDiagram
-  participant ups as UPS_2
-  participant usart
-  participant ser as ups_serial.py
-  participant py as ups_interface.py
-  note right of usart:usart locked access
-  loop every second
-    ups->>+usart: u?<cmd>
-  end
-  usart->>ser: u?<cmd>
-  ser->>usart : >OK<cmd>
-  usart->>-ups: >OK<cmd>
-  py->>+usart : r?status
-  usart->>ups: r?status
-  ups->>usart : statusHex
-  usart->>py: statusHex
-  py->>usart : r?analog
-  usart->>ups: r?analog
-  ups->>usart : analog values
-  usart->>-py: analog values
-
-```
