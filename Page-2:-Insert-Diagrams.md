@@ -23,7 +23,7 @@ sequenceDiagram
   participant usart
   participant ser as ups_serial.py
   participant py as ups_interface.py
-  note right of usart:usart locked access
+  note right of usart:mutual exclusion
   loop every second
     ups->>+usart: u?<cmd>
   end
