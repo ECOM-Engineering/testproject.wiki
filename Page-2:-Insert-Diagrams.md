@@ -11,7 +11,7 @@ B --> D{Rhombus}
 C --> D
 ```
 
-### Following Text is written using [Stack Edit](https://stackedit.io/app#) 
+# Following Text is written using [Stack Edit](https://stackedit.io/app#) 
 
 ## Insert diagrams using mermaid
 Use [AddOn for chrome](https://github.com/BackMarket/github-mermaid-extension) for direct displaying graph in github
