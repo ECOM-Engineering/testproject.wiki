@@ -1,7 +1,7 @@
 ### Check, how to access this page
 Yeah, it appears on the sidebar 
 
-And this will produce a flow chart:
+And this will produce a flow chart using mermaid:
 
 ```mermaid
 graph LR
