@@ -36,4 +36,4 @@ How to insert graphics?
 ## generate diagrams with
 [Mermaid Live Editor](https://mermaid-js.github.io/mermaid-live-editor/ )
 or directly with [Stack Edit](https://stackedit.io/app#)
-
+**Goto Page 2 for diagrams**
