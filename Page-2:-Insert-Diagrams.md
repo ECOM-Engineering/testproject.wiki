@@ -23,13 +23,17 @@ sequenceDiagram
   participant usart
   participant ser as ups_serial.py
   participant py as ups_interface.py
-  note right of usart:mutual exclusion
+  participant user
+  note right of usart:usart locked access
   loop every second
     ups->>+usart: u?<cmd>
   end
   usart->>ser: u?<cmd>
   ser->>usart : >OK<cmd>
   usart->>-ups: >OK<cmd>
+  loop 200ms
+    user->>py : ecGetUPSValues()
+  end
   py->>+usart : r?status
   usart->>ups: r?status
   ups->>usart : statusHex
@@ -38,5 +42,6 @@ sequenceDiagram
   usart->>ups: r?analog
   ups->>usart : analog values
   usart->>-py: analog values
-
+   py->>user : statusHex
+  py->>user : analog values
 ```
