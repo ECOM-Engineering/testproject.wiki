@@ -24,7 +24,7 @@ sequenceDiagram
   participant ser as ups_serial.py
   participant py as ups_interface.py
   participant user
-  note right of usart:usart locked access
+  note over usart:usart mutex access
   loop every second
     ups->>+usart: u?<cmd>
   end
